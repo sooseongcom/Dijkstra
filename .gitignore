@@ -1,0 +1,7 @@
+x64
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.txt
+*.o
+run
