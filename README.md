@@ -33,22 +33,23 @@ Make your graph file with **.txt**.
 ```txt
 L
 v 0
-e 1 6
-e 2 2
+e 1 2
+e 2 5
+e 3 1
 v 1
-e 3 5
+e 2 3
+e 3 2
 v 2
-e 1 7
-e 4 3
-e 5 8
+e 1 3
+e 5 5
 v 3
-e 6 3
+e 2 3
+e 4 1
 v 4
-e 3 4
+e 2 1
+e 5 2
 v 5
-e 6 1
-v 6
-e 4 10
+e 5 0
 ```
 [Line 1]\
 **L** means List Graph.
@@ -60,14 +61,13 @@ e 4 10
 ### 4.2. Matrix Graph
 ```txt
 M
-7
-0 6 2 0 0 0 0
-0 0 0 5 0 0 0
-0 7 0 0 3 8 0
-0 0 0 0 0 0 3
-0 0 0 4 0 0 0
-0 0 0 0 0 0 1
-0 0 0 0 10 0 0
+6
+0 2 5 1 0 0
+0 0 3 2 0 0
+0 3 0 0 5 0
+0 0 3 0 1 0
+0 0 1 0 0 2
+0 0 0 0 0 0
 ```
 [Line 1]\
 **M** means Matrix Graph.
