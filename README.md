@@ -4,9 +4,9 @@ If you need Korean(한국어) explanation, go to <https://sooseongcom.com/post/d
 This is Dijkstra Algorithm implemented by C++ today I learned(TIL).
 
 ## How to Build
-\1. Clone this repository.\
-\2. Run ```make```.\
-\3. Run ```.\run```.
+1\. Clone this repository.\
+2\. Run ```make```.\
+3\. Run ```.\run```.
 
 ## Commands
 * ```load <filepath>```: Load graph file(.txt).
