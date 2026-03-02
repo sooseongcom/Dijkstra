@@ -9,7 +9,7 @@ private:
 	map<int, bool> visited;			//for Dijkstra
 
 public:
-	ListGraph();	//MapGraph(int inpSize);
+	ListGraph();
 	virtual ~ListGraph();
 	void getAdjacentEdges(int vertex, map<int, int>* m);
 	void insertEdge(int from, int to, int weight);
