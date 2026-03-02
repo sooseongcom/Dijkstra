@@ -58,7 +58,7 @@ int ListGraph::getPrev(int vertex) {
 	if (prev.find(vertex) != prev.end()) {
 		return prev[vertex];
 	}
-	else {
+	else {	//Wrong vertex
 		return -1;
 	}
 }

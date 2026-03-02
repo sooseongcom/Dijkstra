@@ -31,8 +31,10 @@ MatrixGraph::~MatrixGraph() {
 void MatrixGraph::getAdjacentEdges(int vertex, map<int, int>* m) {
 	m->clear();
 
-	for (int i = 0; i < size; i++) {
-		m->insert(pair<int, int>(i, matrix[vertex][i]));
+	if (vertex < size) {
+		for (int i = 0; i < size; i++) {
+			m->insert(pair<int, int>(i, matrix[vertex][i]));
+		}
 	}
 
 	return;
@@ -86,7 +88,12 @@ void MatrixGraph::setPrev(int vertex, int previous) {
 }
 
 int MatrixGraph::getPrev(int vertex) {
-	return prev[vertex];
+	if (vertex < size) {
+		return prev[vertex];
+	}
+	else {	//Wrong vertex
+		return -1;
+	}
 }
 
 void MatrixGraph::setVisited(int vertex, bool isVisited) {
