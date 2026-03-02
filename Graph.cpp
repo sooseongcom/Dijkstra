@@ -29,7 +29,7 @@ int Graph::dijkstra(int vertex) {
 	
 	while(1) {
 		int u = choose();	//choose() returns a value u such that getDistance(u) = minimum getDistance(w) where visited[w]=false
-		if (getVisited(u) == true) break;
+		if (u == -1 || getVisited(u) == true) break;
 
 		setVisited(u, true);
 		getAdjacentEdges(u, &adjacentEdges);
@@ -64,7 +64,7 @@ void Graph::shortestPath(int start, int dest, vector<int>* result) {
 	if (curr == start) {
 		path.push(curr);
 	}
-	else {
+	else {	//No path
 		result->clear();
 		return;
 	}

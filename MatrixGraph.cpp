@@ -106,11 +106,11 @@ void MatrixGraph::arraysInit() {
 }
 
 int MatrixGraph::choose() {
-	int nearIdx = 0;
+	int nearIdx = -1;
 	
-	for (int i = 1; i < size; i++) {
+	for (int i = 0; i < size; i++) {
 		if (visited[i] == false) {
-			if (dist[nearIdx] > dist[i]) {
+			if (nearIdx == -1 || dist[nearIdx] > dist[i]) {
 				nearIdx = i;
 			}
 		}

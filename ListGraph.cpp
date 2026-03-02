@@ -89,7 +89,7 @@ int ListGraph::choose() {
 	
 	for (auto iter = list.begin(); iter != list.end(); iter++) {
 		if (visited[iter->first] == false) {
-			if (nearIdx==-1 || dist[nearIdx] > dist[iter->first]) {
+			if (nearIdx == -1 || dist[nearIdx] > dist[iter->first]) {
 				nearIdx = iter->first;
 			}
 		}
