@@ -10,11 +10,9 @@ int Graph::getSize() {
 }
 
 int Graph::dijkstra(int vertex) {
-	arraysInit();
+	arraysInit();	//Init dist, prev, visited
 
 	map<int, int> adjacentEdges;
-	int prevIdx = 0;
-
 	getAdjacentEdges(vertex, &adjacentEdges);
 	
 	for (auto iter = adjacentEdges.begin(); iter != adjacentEdges.end(); iter++) {
@@ -25,7 +23,6 @@ int Graph::dijkstra(int vertex) {
 
 	setVisited(vertex, true);
 	setDistance(vertex, 0);
-	prevIdx = vertex;
 	
 	while(1) {
 		int u = choose();	//choose() returns a value u such that getDistance(u) = minimum getDistance(w) where visited[w]=false
@@ -43,8 +40,6 @@ int Graph::dijkstra(int vertex) {
 				}
 			}
 		}
-
-		prevIdx = u;
 	}
 
 	return 0;
